@@ -1,1 +1,1 @@
-print("Hello Github, this is an updted message!")
+print("Hello Github, this is an updated message!")
